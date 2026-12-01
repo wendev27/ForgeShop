@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #1a1c1e;
+  --color-navy: #032448;
+  --color-slate: #1f3a5f;
+  --color-canvas: #faf9fc;
+  --color-surface: #ffffff;
+  --color-well: #f4f3f7;
+  --color-line: #c4c6cf;
+  --color-muted: #565f70;
+  --color-success: #1b6e43;
+  --color-error: #ba1a1a;
+  --font-sans: "Commissioner", sans-serif;
+  --font-display: "Red Hat Display", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+}
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #faf9fc;
+  color: #1a1c1e;
+  font-family: "Commissioner", sans-serif;
+}
+button, input, select, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 2px solid #032448; outline-offset: 3px; }
+.tabular { font-variant-numeric: tabular-nums; }
+.text-balance { text-wrap: balance; }
