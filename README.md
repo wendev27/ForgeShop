@@ -51,6 +51,7 @@ Folders are added as each phase starts.
 | Claim                                      | Proof (link)                                       | Status   |
 | ------------------------------------------ | -------------------------------------------------- | -------- |
 | Monorepo layout and PR workflow documented | `docs/adr/0001-monorepo-layout-and-pr-workflow.md` | Verified |
+| Codebase issues and backlogs               | `docs/issues.md`                                   | Verified |
 
 ## Roadmap
 
